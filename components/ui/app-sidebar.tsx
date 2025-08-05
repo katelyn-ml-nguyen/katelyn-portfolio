@@ -18,27 +18,31 @@ const items = [
     title: "Home",
     url: "/",
     icon: Home,
-    picture: ""
+    picture: "tamu_acceptance.jpg",
   },
   {
     title: "Projects",
     url: "projects",
     icon: FolderOpenDot,
+    picture: "tamu_acceptance.jpg",
   },
   {
     title: "Experience",
     url: "experience",
     icon: ChartSpline,
+    picture: "tamu_acceptance.jpg",
   },
   {
     title: "Service",
     url: "service",
     icon: HandHeart,
+    picture: "tamu_acceptance.jpg",
   },
   {
     title: "Contact",
     url: "contact",
     icon: MailPlus,
+    picture: "",
   },
 ]
 
@@ -47,23 +51,23 @@ export function AppSidebar() {
     <Sidebar>
       <SidebarContent>
         <SidebarGroup>
-          <SidebarGroupLabel className="text-base">Katelyn M. L. Nguyen</SidebarGroupLabel>
+          <SidebarGroupLabel className="text-lg">Katelyn M. L. Nguyen</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               {items.map((item) => (
                 <SidebarMenuItem key={item.title}>
-                  <SidebarMenuButton asChild className="hover: text-lg">
+                  <SidebarMenuButton asChild className="h-auto text-xl hover:text-3xl transition-all duration-300 ease-in-out">
                     <a href={item.url}>
                       <item.icon />
                       <span>{item.title}</span>
                     </a>
                   </SidebarMenuButton>
+                  {/* <img src={item.picture}></img> */}
                 </SidebarMenuItem>
               ))}
-              <img></img>
             </SidebarMenu>
           </SidebarGroupContent>
-          <div className="w-3xs w-full">
+          <div className="w-full">
                 <ThemeToggle/>
             </div>
         </SidebarGroup>

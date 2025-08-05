@@ -54,10 +54,10 @@ export default function RootLayout({
 
           <SidebarProvider>
             <AppSidebar/>
-            <main>
+            <main className="w-full">
               <div className="flex">
                 <SidebarTrigger />
-                <Label className="text-base">Katelyn M. L. Nguyen</Label>
+                <Label className="text-base">   Katelyn M. L. Nguyen</Label>
               </div>
 
 {/* 

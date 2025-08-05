@@ -1,41 +1,59 @@
 import * as React from "react"
 
-import { Card, CardAction, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
+import { Card, CardAction, CardContent, CardDescription, CardFooter, CardHeader, CardTitle, } from "@/components/ui/card";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger, } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 
 export default function Home() {
   return (
     <div>
+    <h1  className="mt-5 mb-5
+            text-8xl hover:text-10xl text-center
+            transition-all duration-300 ease-in-out 
+            font-semibold 
+            bg-gradient-to-r bg-clip-text  text-transparent 
+            from-sky-200 via-cyan-300 to-purple-500
+            animate-text">H O W D Y ! ! !</h1>
+      
+
     <Card className="flex justify-center content-center w-100 m-2">
       <CardHeader>
         <CardTitle className="text-xl">
           H O W D Y !
         </CardTitle>
       </CardHeader>
-      <CardContent> My name is Katelyn M. L. Nguyen
-
-        
-      </CardContent>
-      <CardAction>
-        <Button className="align-center">This is the card action</Button>
+      <CardContent> My name is Katelyn M. L. Nguyen<br/><br/>
+      <CardAction className="rounded-md justify-content:flex=start">
+        <Button  variant={"outline"}><a href="https://linktr.ee/katelyn.ml.nguyen" target="_blank">Visit my Linktree!</a></Button>
       </CardAction>
+      </CardContent>
     </Card>
 
-    <Accordion className="m-3 w-full" type="single" collapsible>
+    <Card className="w-100 m-2">
+      <CardHeader>
+        <CardTitle>Card Title</CardTitle>
+        <CardDescription>Card Description</CardDescription>
+        <CardAction>Card Action</CardAction>
+      </CardHeader>
+      <CardContent>
+        <p>Card Content</p>
+      </CardContent>
+      <CardFooter>
+        <p>Card Footer</p>
+      </CardFooter>
+    </Card>
+
+    <Accordion className="ml-auto mr-auto w-200" type="multiple" >{/*collapsible*/}
       <AccordionItem value="item-1">
         <AccordionTrigger className="text-xl ">Introduction</AccordionTrigger>
         <AccordionContent>
           Howdy! 
-          <br/><br/>My name I am a proud member of the fighting Texas Aggie class of 2025! WHOOP!
-          I am a Texas A&M University alumna with a Bachelor's Degree in Computer Engineering with a minor in Mathematics. 
-          <br/><br/>Outside the classroom, I am involved in several organizations, including HKN-IEEE honor society, Vietnamese Student Association, Society of Asian Scientists and Engineers, and Aggie Women in Computer Science. 
+          <br/><br/>My name is Katelyn and I am a proud member of the fighting Texas Aggie class of 2025! WHOOP!
+          I am a Texas A&M University College Station alumna with a Bachelor's Degree in Computer Engineering and a minor in Mathematics. 
+          <br/><br/>Outside the classroom, I was involved in several organizations, including HKN-IEEE honor society, Vietnamese Student Association, Philippine Student Association, Society of Asian Scientists and Engineers, and Aggie Women in Computer Science. 
           I also love spending my free time dancing, playing Minecraft, solving nonogram puzzles, and playing LinkedIn games.
+          <br/><br/>
+          <img className="w-50" src="tamu_acceptance.jpg"></img>
         </AccordionContent>
       </AccordionItem>
       <AccordionItem value="item-2">
