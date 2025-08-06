@@ -7,16 +7,28 @@ import { Button } from "@/components/ui/button";
 export default function Home() {
   return (
     <div>
-    <h1  className="mt-5 mb-5
-            text-8xl hover:text-10xl text-center
-            transition-all duration-300 ease-in-out 
-            font-semibold 
-            bg-gradient-to-r bg-clip-text  text-transparent 
-            from-sky-200 via-cyan-300 to-purple-500
-            animate-text">H O W D Y ! ! !</h1>
-      
+    
 
-    <Card className="flex justify-center content-center w-100 m-2">
+    <div className="flex flex-col text-right justify-end bg-cyan-300/50 h-200 p-8 
+    bg-cover bg-bottom" style={{ backgroundImage: `url('kyle_field_blue_transparent.png')` }}>
+    <h1  className="mt-auto mb-auto
+      text-6xl md:text-7xl text-center
+      transition-all duration-300 ease-in-out 
+      font-semibold 
+      animate-pulse-text hover:scale-110
+      bg-gradient-to-r bg-clip-text text-transparent 
+      from-sky-200 via-cyan-300 to-purple-500 
+      max-w-full">
+      {/* drop-shadow-[0_0_6px_white]"> */}
+        H O W D Y ! ! !</h1>
+      <h1 className="text-slate font-semibold md:text-9xl text-5xl ">Katelyn</h1>
+      <h1 className="text-slate font-semibold md:text-9xl text-5xl ">Nguyen</h1>
+    </div>
+
+    
+
+
+    {/* <Card className="flex justify-center content-center w-100 m-2">
       <CardHeader>
         <CardTitle className="text-xl">
           H O W D Y !
