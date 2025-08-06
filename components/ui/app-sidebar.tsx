@@ -1,3 +1,5 @@
+'use client'
+
 import { FolderOpenDot, ChartSpline, Home, HandHeart, MailPlus } from "lucide-react"
 
 import {
@@ -11,6 +13,7 @@ import {
   SidebarMenuItem,
 } from "@/components/ui/sidebar"
 import { ThemeToggle } from "./theme-toggle"
+import { useSidebar } from "@/components/ui/sidebar"
 
 // Menu items.
 const items = [
@@ -47,11 +50,13 @@ const items = [
 ]
 
 export function AppSidebar() {
+  const { open } = useSidebar()
   return (
-    <Sidebar>
+    <Sidebar collapsible="icon">
       <SidebarContent>
         <SidebarGroup>
-          <SidebarGroupLabel className="text-lg">Katelyn M. L. Nguyen</SidebarGroupLabel>
+          <SidebarGroupLabel className="text-lg justify-center">Katelyn M. L. Nguyen</SidebarGroupLabel>
+          <br/>
           <SidebarGroupContent>
             <SidebarMenu>
               {items.map((item) => (
@@ -67,9 +72,8 @@ export function AppSidebar() {
               ))}
             </SidebarMenu>
           </SidebarGroupContent>
-          <div className="w-full">
-                <ThemeToggle/>
-            </div>
+          <br/>
+                { open && <ThemeToggle /> }
         </SidebarGroup>
       </SidebarContent>
     </Sidebar>

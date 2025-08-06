@@ -41,10 +41,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={`${outfit.variable} ${firaCode.variable}`}>
-        
-        <div className="m-5 text-lg">
-
-        
+                
         <ThemeProvider
           attribute="class"
           defaultTheme="system"
@@ -54,11 +51,12 @@ export default function RootLayout({
 
           <SidebarProvider>
             <AppSidebar/>
+            {/* <main> */}
             <main className="w-full">
-              <div className="flex">
+              {/* <div className="flex"> */}
                 <SidebarTrigger />
-                <Label className="text-base">   Katelyn M. L. Nguyen</Label>
-              </div>
+                {/* <Label className="text-base">   Katelyn M. L. Nguyen</Label> */}
+              {/* </div> */}
 
 {/* 
               <Breadcrumb className="m-2">
@@ -79,7 +77,6 @@ export default function RootLayout({
           
           {/* {children} */}
         </ThemeProvider>
-        </div>
         
       </body>
     </html>
