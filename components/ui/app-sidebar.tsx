@@ -24,15 +24,15 @@ const items = [
     picture: "tamu_acceptance.jpg",
   },
   {
-    title: "Projects",
-    url: "projects",
-    icon: FolderOpenDot,
-    picture: "tamu_acceptance.jpg",
-  },
-  {
     title: "Experience",
     url: "experience",
     icon: ChartSpline,
+    picture: "tamu_acceptance.jpg",
+  },
+  {
+    title: "Projects",
+    url: "projects",
+    icon: FolderOpenDot,
     picture: "tamu_acceptance.jpg",
   },
   {
