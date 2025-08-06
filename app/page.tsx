@@ -53,19 +53,20 @@ export default function Home() {
       <CardFooter>
         <p>Card Footer</p>
       </CardFooter>
-    </Card>
+    </Card> */}
+    <br/><br/>
 
-    <Accordion className="ml-auto mr-auto w-200" type="multiple" >{/*collapsible*/}
+    <Accordion className="mx-auto max-w-200 p-5" type="multiple" >{/*collapsible*/}
       <AccordionItem value="item-1">
         <AccordionTrigger className="text-xl ">Introduction</AccordionTrigger>
         <AccordionContent>
           Howdy! 
           <br/><br/>My name is Katelyn and I am a proud member of the fighting Texas Aggie class of 2025! WHOOP!
           I am a Texas A&M University College Station alumna with a Bachelor's Degree in Computer Engineering and a minor in Mathematics. 
-          <br/><br/>Outside the classroom, I was involved in several organizations, including HKN-IEEE honor society, Vietnamese Student Association, Philippine Student Association, Society of Asian Scientists and Engineers, and Aggie Women in Computer Science. 
-          I also love spending my free time dancing, playing Minecraft, solving nonogram puzzles, and playing LinkedIn games.
+          <br/><br/>Outside the classroom, I was involved in several organizations, including HKN-IEEE honor society for computer and electrical engineers, Vietnamese Student Association, Philippine Student Association, Society of Asian Scientists and Engineers, and Aggie Women in Computer Science. 
+          I also love spending my free time dancing, playing Minecraft, solving nonogram puzzles, designing Instagram stories on Canva, and playing LinkedIn games!
           <br/><br/>
-          <img className="w-50" src="tamu_acceptance.jpg"></img>
+          <img className="max-w-50 ml-auto mr-auto" src="tamu_acceptance.jpg"></img>
         </AccordionContent>
       </AccordionItem>
       <AccordionItem value="item-2">
@@ -89,6 +90,8 @@ export default function Home() {
           I aim to work at the intersection of software and hardware development, contributing to innovative technological solutions. 
           This program equips me with the knowledge and skills required to excel in the rapidly evolving tech industry. 
           As I progress in my studies, I am confident that I am building a strong foundation to pursue a fulfilling career where I can continue to explore my passion for electronics and computing.
+          <br/><br/>
+          <img className="max-w-50 ml-auto mr-auto" src="future_career.png"></img>
         </AccordionContent>
       </AccordionItem>
       <AccordionItem value="item-3">
@@ -101,6 +104,8 @@ export default function Home() {
           <br/><br/>Looking ahead, my overarching goal is to achieve success in any reputable company. 
           I aspire to be proud of the work I do and find joy in contributing to meaningful and impactful projects.
           {/* <br/><br/>For this upcoming summer specificially, my goal is to obtain a full-time internship in areas relating to either software or hardware. */}
+          <br/><br/>
+          <img className="max-w-50 ml-auto mr-auto" src="future_career.png"></img>
         </AccordionContent>
       </AccordionItem>
     </Accordion>
