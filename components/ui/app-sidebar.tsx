@@ -14,6 +14,8 @@ import {
 } from "@/components/ui/sidebar"
 import { ThemeToggle } from "./theme-toggle"
 import { useSidebar } from "@/components/ui/sidebar"
+import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
+
 
 // Menu items.
 const items = [
@@ -25,25 +27,45 @@ const items = [
   },
   {
     title: "Experience",
-    url: "experience",
+    url: "/experience",
     icon: ChartSpline,
     picture: "tamu_acceptance.jpg",
+    children: [
+      {
+        title: "HP Inc.",
+        url: "experience/HPInc",
+        icon: "hp_logo.png",
+        picture: "HP_katelyn.png",
+      },
+      {
+        title: "MS Directional",
+        url: "experience/MSDirectional",
+        icon: "ms_directional_logo.png",
+        picture: "ms_directional_katelyn.png",
+      },
+      {
+        title: "Peer Teacher and Student Assistant",
+        url: "experience/PeerTeacher",
+        icon: "tamu_logo.png",
+        picture: "tamu_logo.png",
+      },
+    ],
   },
   {
     title: "Projects",
-    url: "projects",
+    url: "/projects",
     icon: FolderOpenDot,
     picture: "tamu_acceptance.jpg",
   },
   {
     title: "Service",
-    url: "service",
+    url: "/service",
     icon: HandHeart,
     picture: "tamu_acceptance.jpg",
   },
   {
     title: "Contact",
-    url: "contact",
+    url: "/contact",
     icon: MailPlus,
     picture: "",
   },
@@ -55,18 +77,24 @@ export function AppSidebar() {
     <Sidebar collapsible="icon">
       <SidebarContent>
         <SidebarGroup>
-          <SidebarGroupLabel className="text-lg justify-center">Katelyn M. L. Nguyen</SidebarGroupLabel>
+          <SidebarGroupLabel className="text-lg justify-center dark:text-white">Katelyn M. L. Nguyen</SidebarGroupLabel>
           <br/>
           <SidebarGroupContent>
             <SidebarMenu>
               {items.map((item) => (
                 <SidebarMenuItem key={item.title}>
-                  <SidebarMenuButton asChild className="h-auto text-xl hover:text-3xl transition-all duration-300 ease-in-out">
-                    <a href={item.url}>
-                      <item.icon />
-                      <span>{item.title}</span>
-                    </a>
-                  </SidebarMenuButton>
+                  {/* <Tooltip> */}
+                    {/* <TooltipTrigger> */}
+                      <SidebarMenuButton asChild className="h-auto text-xl hover:text-3xl transition-all duration-300 ease-in-out">
+                        <a href={item.url}>
+                          <item.icon />
+                          <span>{item.title}</span>
+                        </a>
+                      </SidebarMenuButton>
+                    {/* </TooltipTrigger> */}
+                    {/* <TooltipContent>{item.title}</TooltipContent> */}
+                  {/* </Tooltip> */}
+                  
                   {/* <img src={item.picture}></img> */}
                 </SidebarMenuItem>
               ))}

@@ -21,7 +21,7 @@ export function ThemeToggle() {
       <DropdownMenuTrigger asChild>
         {/* <Switch id="theme-toggle-switch"/>
         <Label htmlFor="theme-toggle-switch">Theme</Label> */}
-        <Button variant="outline" size="icon" className="w-auto flex items-center">
+        <Button variant="outline" size="icon" className="w-auto flex items-center dark:hover:bg-accent/50 dark:text-white">
           <Sun className="dark:hidden h-[1.2rem] w-[1.2rem] scale-100 rotate-0 transition-all dark:scale-0 dark:-rotate-90" />
           <Moon className="dark:block hidden h-[1.2rem] w-[1.2rem] scale-0 rotate-90 transition-all dark:scale-100 dark:rotate-0" />
           Toggle Theme

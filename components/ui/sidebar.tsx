@@ -273,7 +273,7 @@ function SidebarTrigger({
       }}
       {...props}
     >
-      <Menu />
+      <Menu className="dark:text-white"/>
       <span className="sr-only">Toggle Sidebar</span>
     </Button>
   )
