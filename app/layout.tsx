@@ -1,20 +1,9 @@
 import type { Metadata } from "next";
 import { Outfit, Fira_Code } from "next/font/google";
-import { ThemeProvider } from "@/components/theme-provider";
-import { ThemeToggle } from "@/components/ui/theme-toggle";
-import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar"
-import { AppSidebar } from "@/components/ui/app-sidebar"
 import "./globals.css";
-import {
-  Breadcrumb,
-  BreadcrumbItem,
-  BreadcrumbLink,
-  BreadcrumbList,
-  BreadcrumbPage,
-  BreadcrumbSeparator,
-} from "@/components/ui/breadcrumb"
-import { Label } from "@/components/ui/label"
+import LayoutContent from "./layoutContent";
 
+import KatelynLogo from '@/public/k_logo_black_bgr-removebg-preview.ico'
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -31,53 +20,33 @@ const firaCode = Fira_Code({
 export const metadata: Metadata = {
   title: "Katelyn M. L. Nguyen",
   description: "Personal Portfolio",
+  icons: {
+    // icon: 'linktree_logo_resume.png',
+    icon: 'k_logo_black_bgr-removebg-preview.ico',
+  },
+  // icons: [
+  //   {
+  //     rel: 'icon',
+  //     url: '/linktree_logo_resume.png',
+  //     media: '(prefers-color-scheme: light)',
+  //   },
+  //   {
+  //     rel: 'icon',
+  //     url: '/linktree_logo_resume.png', /**TODO: Update this logo once i can make it white with transparent background */
+  //     media: '(prefers-color-scheme: dark)',
+  //   },
+  // ],
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={`${outfit.variable} ${firaCode.variable}`}>
-                
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="system"
-          enableSystem
-          disableTransitionOnChange
-        >
-
-          <SidebarProvider>
-            <AppSidebar/>
-            {/* <main> */}
-            <main className="w-full">
-              {/* <div className="flex"> */}
-                <SidebarTrigger />
-                {/* <Label className="text-base">   Katelyn M. L. Nguyen</Label> */}
-              {/* </div> */}
-
-{/* 
-              <Breadcrumb className="m-2">
-                <BreadcrumbList>
-                  <BreadcrumbSeparator />
-                  <BreadcrumbItem>
-                    <BreadcrumbLink href="/">Home</BreadcrumbLink>
-                  </BreadcrumbItem>
-                </BreadcrumbList>
-              </Breadcrumb> */}
-
-              
-              {children}
-            </main>
-          </SidebarProvider>
-
-          
-          
-          {/* {children} */}
-        </ThemeProvider>
-        
+        <LayoutContent>{children}</LayoutContent>
       </body>
     </html>
   );
