@@ -2,10 +2,31 @@ import * as React from "react"
 
 import { Card, CardAction, CardContent, CardHeader, CardTitle, CardDescription, CardFooter } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger, } from "@/components/ui/accordion";
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel"
+
 
 export default function Home() {
   return (
     <>
+    {/* <Carousel className="size-fit max-w-xs">
+      <CarouselContent>
+        {Array.from({ length: 5 }).map((_, index) => (
+          <CarouselItem key={index}>
+            <div className="p-1">
+              <Card>
+                <CardContent className="flex aspect-square items-center justify-center p-6">
+                  <span className="text-4xl font-semibold">{index + 1}</span>
+                </CardContent>
+              </Card>
+            </div>
+          </CarouselItem>
+        ))}
+      </CarouselContent>
+      <CarouselPrevious />
+      <CarouselNext />
+    </Carousel> */}
+    
+    <div className="md:size-fit md:mx-auto flex flex-col gap-10">
     <Card>
       <CardHeader>
         <CardTitle>HP Inc.</CardTitle>
@@ -25,7 +46,7 @@ export default function Home() {
         </ul><br/>
       </CardContent>
       <CardFooter>
-        Highlighted Skills
+        <a href="/experience/HPInc"><u>Read more about my experience at HP Inc.!</u></a>
       </CardFooter>
     </Card>
 
@@ -73,6 +94,7 @@ export default function Home() {
         Highlighted Skills
       </CardFooter>
     </Card>
+    </div>
     </>
   );
 }

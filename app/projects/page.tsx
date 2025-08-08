@@ -26,7 +26,6 @@ export default function Projects() {
           type="single"
           collapsible
           className="w-full"
-          defaultValue="item-1"
           >
         <AccordionItem value="item-1">
             <AccordionTrigger>What is XycLOps?</AccordionTrigger>
