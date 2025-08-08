@@ -1,6 +1,6 @@
 export const homeContent = [
   {
-    index: 1,
+    index: "item-1",
     title: "Introduction",
     paragraphs: [
         "Howdy!",
@@ -15,7 +15,7 @@ export const homeContent = [
     }
   },
   {
-    index: 2,
+    index: "item-2",
     title: "Why Computer Engineering?",
     paragraphs: [
         "I decided to pursue a degree in Computer Engineering because I have always been fascinated with the inner workings of electronic devices my dad helped foster within me. "
@@ -43,7 +43,7 @@ export const homeContent = [
     }
   },
   {
-    index: 3,
+    index: "item-3",
     title: "My Career Goals",
     paragraphs: [
         "With technology growing rapidly, I aspire to utilize my education and skills to become a key component in the industry. "

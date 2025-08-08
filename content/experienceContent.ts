@@ -53,10 +53,29 @@ export const experienceContent = [
     ],
     location: "College Station, TX",
     skills: ["Python", "Spyder IDE"],
-    detailsLink: "/experience/PeerTeacher",
+    // detailsLink: "/experience/PeerTeacher",
     bullets: [
         "Taught freshmen engineering students Python and Spyder Integrated Development Environment",
         "Provided open one-on-one mentoring sessions to students seeking additional support outside of lecture ",
     ],
   },
 ];
+
+
+// TEMPLATE ========================
+// {
+//     index: ,
+//     workplace: "",
+//     positionAndDates: [
+//         {
+//             pos: "",
+//             date: "",
+//         },
+//     ],
+//     location: "",
+//     skills: ["",],
+//     detailsLink: "",
+//     bullets: [
+//         "",
+//     ],
+//   },

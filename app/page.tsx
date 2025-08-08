@@ -20,7 +20,7 @@ export default function Home() {
       <br/><br/>
       <Accordion className="mx-auto md:max-w-5xl max-w-sm p-5" type="multiple">
         {homeContent.map((item) => (
-            <AccordionItem value={"item-"+item.index} key={"item-"+item.index}>
+            <AccordionItem value={item.index} key={item.index}>
             <AccordionTrigger className="text-xl">{item.title}</AccordionTrigger>
             <AccordionContent>
                 {item.paragraphs.map((para, i) => (
