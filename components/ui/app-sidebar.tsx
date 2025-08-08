@@ -1,6 +1,6 @@
 'use client'
 
-import { FolderOpenDot, ChartSpline, Home, HandHeart, MailPlus } from "lucide-react"
+import { FolderOpenDot, ChartSpline, Home, HandHeart, KeySquare, MailPlus } from "lucide-react"
 
 import {
   Sidebar,
@@ -52,6 +52,12 @@ const items = [
     ],
   },
   {
+    title: "Leadership",
+    url: "/leadership",
+    icon: KeySquare,
+    picture: "tamu_acceptance.jpg",
+  },
+  {
     title: "Projects",
     url: "/projects",
     icon: FolderOpenDot,
@@ -94,7 +100,7 @@ export function AppSidebar() {
                     {/* </TooltipTrigger> */}
                     {/* <TooltipContent>{item.title}</TooltipContent> */}
                   {/* </Tooltip> */}
-                  
+
                   {/* <img src={item.picture}></img> */}
                 </SidebarMenuItem>
               ))}

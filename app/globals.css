@@ -11,6 +11,11 @@
     @apply bg-background text-foreground;
   }
 }
+
+.skill-bubble {
+  @apply rounded-md border-solid border-1 w-fit px-2;
+}
+
 :root {
   --background: oklch(0.9816 0.0017 247.8390);
   --foreground: oklch(0.1649 0.0352 281.8285);

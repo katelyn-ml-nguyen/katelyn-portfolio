@@ -17,8 +17,8 @@ export default function Home() {
             bg-gradient-to-r bg-clip-text text-transparent 
             from-sky-200 via-cyan-300 to-purple-500 
             max-w-full">H O W D Y ! ! !</h1> */}
-          <h1 className="text-slate font-semibold md:text-8xl text-5xl ">Katelyn</h1>
-          <h1 className="text-slate font-semibold md:text-8xl text-5xl ">Nguyen</h1>
+          <h1 className="text-slate font-semibold text-white md:text-8xl text-5xl ">Katelyn</h1>
+          <h1 className="text-slate font-semibold text-white md:text-8xl text-5xl ">Nguyen</h1>
           
 
 
