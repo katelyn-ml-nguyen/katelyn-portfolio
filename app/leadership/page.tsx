@@ -10,11 +10,15 @@ import {
   CardContent,
   CardFooter,
 } from "@/components/ui/card";
+import ResumeCard from "@/components/ui/ResumeCard";
 
 export default function LeadershipPage() {
   return (
     <div className="md:size-fit md:mx-auto flex flex-col gap-10 p-5">
-      {leadershipContent.map((exp) => (
+      {leadershipContent.map((lead) => (
+        <ResumeCard key={lead.index} type="leadership" data={lead} />
+      ))}
+      {/* {leadershipContent.map((exp) => (
         <Card key={exp.index} className="p-4 shadow-md rounded-lg border border-muted">
           <CardHeader className="space-y-1">
             <CardTitle className="text-lg font-semibold">{exp.org+" ("+exp.abbreviation+")"}</CardTitle>
@@ -49,7 +53,7 @@ export default function LeadershipPage() {
               {exp.skills.map((skill, i) => (
                 <span
                   key={i}
-                  className="px-2 py-1 text-xs bg-muted text-muted-foreground rounded-full"
+                  className="skill-bubble"
                 >
                   {skill}
                 </span>
@@ -65,7 +69,7 @@ export default function LeadershipPage() {
             </CardFooter>
           )}
         </Card>
-      ))}
+      ))} */}
     </div>
   );
 }

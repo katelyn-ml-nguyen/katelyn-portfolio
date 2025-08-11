@@ -13,7 +13,7 @@
 }
 
 .skill-bubble {
-  @apply rounded-md border-solid border-1 w-fit px-2;
+  @apply px-2 py-1 text-xs bg-muted text-muted-foreground rounded-full;
 }
 
 :root {
