@@ -1,6 +1,22 @@
 export const experienceContent = [
   {
     index: 1,
+    workplace: "Paycom",
+    positionAndDates: [
+        {
+            pos: "Software Developer III",
+            date: "Jun 2025 - Present",
+        },
+    ],
+    location: "Irving, TX",
+    skills: ["HTML", "CSS", "TailwindCSS", "PHP", "React", "Next.js", "MySQL", "C#"],
+    detailsLink: "/experience/Paycom",
+    bullets: [
+        "Currently in training and undergoing team placement!",
+    ],
+  },
+  {
+    index: 2,
     workplace: "HP Inc.",
     positionAndDates: [
         {
@@ -20,7 +36,7 @@ export const experienceContent = [
     ],
   },
   {
-    index: 2,
+    index: 3,
     workplace: "MS Directional",
     positionAndDates: [
         {
@@ -43,7 +59,7 @@ export const experienceContent = [
     ],
   },
   {
-    index: 3,
+    index: 4,
     workplace: "Texas A&M Engineering",
     positionAndDates: [
         {

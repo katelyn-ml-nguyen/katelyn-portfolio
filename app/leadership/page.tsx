@@ -1,5 +1,5 @@
 import * as React from "react";
-import { leadershipContent } from "@/content/leadershipContent";
+import { leadershipContent } from "@/content/leadershipC/leadershipContent";
 
 import {
   Card,

@@ -1,5 +1,5 @@
 import * as React from "react";
-import { experienceContent } from "@/content/experienceContent";
+import { experienceContent } from "@/content/experienceC/experienceContent";
 
 import {
   Card,

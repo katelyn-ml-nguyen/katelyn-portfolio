@@ -1,7 +1,7 @@
 'use client'
 import * as React from "react"
 
-import { hpContent, hp_images } from "@/content/hpContent";
+import { hpContent, hp_images } from "@/content/experienceC/hpContent";
 
 import { Card, CardAction, CardContent, CardHeader, CardTitle, CardDescription, CardFooter } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger, } from "@/components/ui/accordion";

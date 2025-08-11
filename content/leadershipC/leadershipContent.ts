@@ -44,7 +44,7 @@ export const leadershipContent = [
             "Spearheaded the establishment of a graphic design, videography, and photography Media Team to distribute workload",
         ],
         skills: [
-            "Canva", "photography", "photo editing", "graphic design", "Instagram", "Facebook"
+            "Canva", "Instagram", "Facebook", "photography", "photo editing", "graphic design", 
         ],
     },
 ];
