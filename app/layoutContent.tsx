@@ -16,14 +16,14 @@ export default function LayoutContent({
   const [showContent, setShowContent] = useState(false)
 
   useEffect(() => {
-    const hasSeenIntro = sessionStorage.getItem('hasSeenIntro')
+    const hasSeenIntro = sessionStorage.getItem("hasSeenIntro")
     if (hasSeenIntro) {
       setShowContent(true)
     }
   }, [])
 
   const handleIntroComplete = () => {
-    sessionStorage.setItem('hasSeenIntro', 'true')
+    sessionStorage.setItem("hasSeenIntro", "true")
     setShowContent(true)
   }
 

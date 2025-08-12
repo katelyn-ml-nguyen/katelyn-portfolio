@@ -1,6 +1,6 @@
 export const projectContent = [
     {
-        index: "item-1",
+        index: 1,
         logo: "",
         projectName: "XycLOps: Xyce-Linked Circuit Optimizer",
         sponsor: "Sandia National Laboratories",
@@ -37,7 +37,7 @@ export const projectContent = [
         ]
     },
     {
-        index: "item-2",
+        index: 2,
         logo: "",
         projectName: "Digital Battleship",
         sponsor: "Texas A&M University Department of Computer Engineering",
@@ -68,7 +68,7 @@ export const projectContent = [
         ]
     },
     {
-        index: "item-3",
+        index: 3,
         logo: "",
         projectName: "Point of Sales System",
         sponsor: "Texas A&M University Department of Computer Science",
@@ -90,7 +90,7 @@ export const projectContent = [
         ],
         projectCredits: [
             {
-                title: "Instructors",
+                title: "Instructor",
                 name: "Dr. Robert Lightfoot",
             },
             {
@@ -100,7 +100,7 @@ export const projectContent = [
         ]
     },
     {
-        index: "item-4",
+        index: 4,
         logo: "",
         projectName: "Licensing Management Systems, Inventory Management System",
         sponsor: "MS Directional",

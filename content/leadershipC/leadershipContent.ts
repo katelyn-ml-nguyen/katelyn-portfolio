@@ -1,6 +1,6 @@
 export const leadershipContent = [
     {
-        index: "item-1",
+        index: 1,
         logo: "",
         abbreviation: "IEEE-HKN",
         org: "Eta Kappa Nu Academic Honor Society",
@@ -22,7 +22,7 @@ export const leadershipContent = [
         ],
     },
     {
-        index: "item-2",
+        index: 2,
         logo: "",
         abbreviation: "VSA",
         org: "Vietnamese Student Association",
