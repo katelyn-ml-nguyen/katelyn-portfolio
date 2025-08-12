@@ -5,9 +5,9 @@ export const ms_images = [
   },
 ]
 
-import { AccordionItemType } from "@/types/accordionTypes";
+import { SubpageAccordionItemType } from "@/types/accordionTypes";
 
-export const msContent: AccordionItemType[] = [
+export const msContent: SubpageAccordionItemType[] = [
   {
     value: "item-1",
     title: "My Place in MS Directional",

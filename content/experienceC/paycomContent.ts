@@ -5,11 +5,11 @@ export const paycom_images = [
   },
 ]
 
-import { AccordionItemType } from "@/types/accordionTypes";
+import { SubpageAccordionItemType } from "@/types/accordionTypes";
 
-export const paycomContent: AccordionItemType[] = [
+export const paycomContent: SubpageAccordionItemType[] = [
   {
-    value: #,
+    value: "item-1",
     title: "",
     content: [
       {
@@ -43,7 +43,7 @@ export const paycomContent: AccordionItemType[] = [
 
 // TEMPLATE ===============
 //   {
-//     value: #,
+//     value: "item-#",
 //     title: "",
 //     content: [
 //       {

@@ -1,10 +1,10 @@
-export type AccordionBlock = {
+export type SubpageAccordionBlock = {
   type: "paragraph" | "subtitle" | "image" | "link";
   text: string;
 };
 
-export type AccordionItemType = {
+export type SubpageAccordionItemType = {
   value: string;
   title: string;
-  content: AccordionBlock[];
+  content: SubpageAccordionBlock[];
 };

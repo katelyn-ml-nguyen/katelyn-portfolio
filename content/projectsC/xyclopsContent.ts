@@ -17,9 +17,9 @@ export const xyclops_images = [
     // },
 ];
 
-import { AccordionItemType } from "@/types/accordionTypes";
+import { SubpageAccordionItemType } from "@/types/accordionTypes";
 
-export const xyclopsContent: AccordionItemType[] = [
+export const xyclopsContent: SubpageAccordionItemType[] = [
   {
     value: "item-1",
     title: "What is XycLOps?",

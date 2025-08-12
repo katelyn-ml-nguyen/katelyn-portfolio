@@ -33,9 +33,9 @@ export const hp_images = [
   },
 ]
 
-import { AccordionItemType } from "@/types/accordionTypes";
+import { SubpageAccordionItemType } from "@/types/accordionTypes";
 
-export const hpContent: AccordionItemType[] = [
+export const hpContent: SubpageAccordionItemType[] = [
   {
     value: "item-1",
     title: "My Place in HP Inc.",
