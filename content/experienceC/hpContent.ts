@@ -33,18 +33,7 @@ export const hp_images = [
   },
 ]
 
-// content/accordionContent.ts
-
-export type AccordionBlock = {
-  type: "paragraph" | "subtitle";
-  text: string;
-};
-
-export type AccordionItemType = {
-  value: string;
-  title: string;
-  content: AccordionBlock[];
-};
+import { AccordionItemType } from "@/types/accordionTypes";
 
 export const hpContent: AccordionItemType[] = [
   {

@@ -17,17 +17,7 @@ export const xyclops_images = [
     // },
 ];
 
-export type AccordionBlock = {
-  type: "paragraph" | "subtitle" | "image" | "link";
-  text: string;
-  href?: string; // the "?" makes it optional! I'm only using href for "link" types
-};
-
-export type AccordionItemType = {
-  value: string;
-  title: string;
-  content: AccordionBlock[];
-};
+import { AccordionItemType } from "@/types/accordionTypes";
 
 export const xyclopsContent: AccordionItemType[] = [
   {

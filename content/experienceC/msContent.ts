@@ -5,18 +5,7 @@ export const ms_images = [
   },
 ]
 
-// content/accordionContent.ts
-
-export type AccordionBlock = {
-  type: "paragraph" | "subtitle" | "image";
-  text: string;
-};
-
-export type AccordionItemType = {
-  value: string;
-  title: string;
-  content: AccordionBlock[];
-};
+import { AccordionItemType } from "@/types/accordionTypes";
 
 export const msContent: AccordionItemType[] = [
   {
