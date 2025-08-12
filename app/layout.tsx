@@ -48,6 +48,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={`${outfit.variable} ${firaCode.variable}`}>
         <LayoutContent>{children}</LayoutContent>
+        {/* <SiteFooter/> */}
       </body>
     </html>
   );
