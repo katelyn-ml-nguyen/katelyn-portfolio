@@ -18,8 +18,9 @@ export const xyclops_images = [
 ];
 
 export type AccordionBlock = {
-  type: "paragraph" | "subtitle" | "image";
+  type: "paragraph" | "subtitle" | "image" | "link";
   text: string;
+  href?: string; // the "?" makes it optional! I'm only using href for "link" types
 };
 
 export type AccordionItemType = {
@@ -65,7 +66,7 @@ export const xyclopsContent: AccordionItemType[] = [
     content: [
       {
         type: "image",
-        text: "xyclops_images/sandia-xyclops-poster.png",
+        text: "/xyclops_images/sandia-xyclops-poster.png",
       },
     ],
   },  

@@ -34,8 +34,8 @@ const items = [
       {
         title: "HP Inc.",
         url: "experience/HPInc",
-        icon: "hp_logo.png",
-        picture: "HP_katelyn.png",
+        icon: "hp_images/hp_logo.png",
+        picture: "hp_images/HP_katelyn.png",
       },
       {
         title: "MS Directional",
