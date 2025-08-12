@@ -11,7 +11,7 @@ export const projectContent = [
             },
         ],
         location: "College Station, TX",
-        detailsLink: "/projects/XycLOPs",
+        detailsLink: "/projects/XycLOps",
         bullets: [
             "Collaborated weekly with our sponsor to integrate their open-source circuit simulator tool, Xyce",
             "Designed an open-source, deployable circuit optimization tool to streamline the analog circuit design process using Python",

@@ -45,10 +45,10 @@ export const breadcrumbRegistry: {
   "/projects": {
     label: "Projects",
     crumbs: [
-      { label: "XycLOps", href: "/experience/XycLOps" },
-      { label: "Digital Battleship", href: "/experience/digitalBattleship" },
-      { label: "Point of Sales System", href: "/experience/POS" },
-      { label: "License Manager System & Inventory Manager System", href: "/experience/LicensingInventory" },
+      { label: "XycLOps", href: "/projects/XycLOps" },
+      { label: "Digital Battleship", href: "/projects/digitalBattleship" },
+      { label: "Point of Sales System", href: "/projects/POS" },
+      { label: "License Manager System & Inventory Manager System", href: "/projects/LicensingInventory" },
       // Add more subpages here
     ],
   },

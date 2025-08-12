@@ -1,11 +1,16 @@
+'use client'
 import * as React from "react"
 
-import { Card, CardAction, CardContent, CardHeader, CardTitle, CardDescription, CardFooter } from "@/components/ui/card";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger, } from "@/components/ui/accordion";
+import { msContent, ms_images } from "@/content/experienceC/msContent";
+
+import DetailsAccordion from "@/components/ui/DetailsAccordion";
+import ImageCarousel from "@/components/ui/ImageCarousel";
 
 export default function Home() {
   return (
     <>
+    <DetailsAccordion items={msContent}/>
+    <ImageCarousel images={ms_images}/>
     </>
   );
 }
