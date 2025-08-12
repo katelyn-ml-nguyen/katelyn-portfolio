@@ -7,8 +7,9 @@ import {
 } from "@/components/ui/accordion"; // Adjust import paths as needed
 
 type ContentBlock = {
-  type: "subtitle" | "paragraph" | "image";
+  type: "subtitle" | "paragraph" | "image" | "link";
   text: string;
+  href?: string;
 };
 
 type AccordionItemData = {
@@ -45,6 +46,12 @@ const DetailsAccordion: React.FC<DetailsAccordionProps> = ({ items }) => {
                 case "image":
                   return (
                     <img key={i} className="rounded-md mb-4" src={block.text} alt="Accordion visual" />
+                  );
+                case "link":
+                  return (
+                    <div key={i} className="mb-4">
+                    <a href={block.href || block.text} target="_blank" className="text-sm text-violet-500 hover:underline" rel="noopener noreferrer">{block.text}</a>
+                    </div>
                   );
                 default:
                   return null;

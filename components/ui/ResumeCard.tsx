@@ -66,7 +66,7 @@ const ResumeCard: React.FC<ResumeCardProps> = ({ type, data }) => {
         <>
           <CardTitle className="text-lg font-semibold">{data.projectName}</CardTitle>
           <CardDescription className="text-sm text-muted-foreground">
-            <div className="pb-3 italic">{data.sponsor}</div>
+            <div className="pb-3 italic dark:text-white">{data.sponsor}</div>
             {data.positionAndDates.map((entry, i) => (
               <div
                 key={i}
@@ -136,7 +136,7 @@ const ResumeCard: React.FC<ResumeCardProps> = ({ type, data }) => {
       return (
         <CardFooter className="py-2 flex flex-col gap-2 items-start">
           {data.projectCredits.length > 0 && (
-            <div className="text-xs text-muted-foreground space-y-1 text-left">
+            <div className="text-xs text-muted-foreground space-y-1 text-left dark:text-white">
               {data.projectCredits.map((credit, i) => (
                 <div key={i}>
                   <b>{credit.title}:</b> {credit.name}
@@ -147,7 +147,7 @@ const ResumeCard: React.FC<ResumeCardProps> = ({ type, data }) => {
           {data.detailsLink && (
             <a
               href={data.detailsLink}
-              className="text-sm text-violet-500 hover:underline text-left"
+              className="text-sm text-violet-500 dark:text-teal-300 hover:underline text-left"
             >
               {"> "}Read more about my {data.projectName} project!
             </a>
@@ -161,7 +161,7 @@ const ResumeCard: React.FC<ResumeCardProps> = ({ type, data }) => {
         <CardFooter className="pt-2">
           <a
             href={data.detailsLink}
-            className="text-sm text-violet-500 hover:underline"
+            className="text-sm text-violet-500 dark:text-teal-300 hover:underline"
           >
             {"> "}Read more about my experience at {data.workplace}!
           </a>
@@ -174,7 +174,7 @@ const ResumeCard: React.FC<ResumeCardProps> = ({ type, data }) => {
         <CardFooter className="pt-2">
           <a
             href={data.detailsLink}
-            className="text-sm text-violet-500 hover:underline"
+            className="text-sm text-violet-500 dark:text-teal-300 hover:underline"
           >
             {"> "}Read more about my experience as a leader in {data.abbreviation}!
           </a>
