@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Outfit, Fira_Code } from "next/font/google";
 import "./globals.css";
 import LayoutContent from "./layoutContent";
+import SiteFooter from "@/components/SiteFooter";
 
 import KatelynLogo from '@/public/k_logo_black_bgr-removebg-preview.ico'
 

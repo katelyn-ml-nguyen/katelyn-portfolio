@@ -5,6 +5,7 @@ import { FolderOpenDot, ChartSpline, Home, HandHeart, KeySquare, MailPlus } from
 import {
   Sidebar,
   SidebarContent,
+  SidebarFooter,
   SidebarGroup,
   SidebarGroupContent,
   SidebarGroupLabel,
@@ -15,6 +16,7 @@ import {
 import { ThemeToggle } from "./theme-toggle"
 import { useSidebar } from "@/components/ui/sidebar"
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
+import SiteFooter from "../SiteFooter"
 
 
 // Menu items.
@@ -110,6 +112,12 @@ export function AppSidebar() {
                 { open && <ThemeToggle /> }
         </SidebarGroup>
       </SidebarContent>
+      <SidebarFooter>
+        <div className="md:hidden">
+          <SiteFooter></SiteFooter>
+          
+        </div>
+      </SidebarFooter>
     </Sidebar>
   )
 }

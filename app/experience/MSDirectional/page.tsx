@@ -3,8 +3,8 @@ import * as React from "react"
 
 import { msContent, ms_images } from "@/content/experienceC/msContent";
 
-import DetailsAccordion from "@/components/ui/DetailsAccordion";
-import ImageCarousel from "@/components/ui/ImageCarousel";
+import DetailsAccordion from "@/components/DetailsAccordion";
+import ImageCarousel from "@/components/ImageCarousel";
 
 export default function Home() {
   return (

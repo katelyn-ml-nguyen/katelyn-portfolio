@@ -3,8 +3,8 @@ import * as React from "react"
 
 import { hpContent, hp_images } from "@/content/experienceC/hpContent";
 
-import ImageCarousel from "@/components/ui/ImageCarousel";
-import DetailsAccordion from "@/components/ui/DetailsAccordion";
+import ImageCarousel from "@/components/ImageCarousel";
+import DetailsAccordion from "@/components/DetailsAccordion";
 
 
 export default function hpAccordion() {

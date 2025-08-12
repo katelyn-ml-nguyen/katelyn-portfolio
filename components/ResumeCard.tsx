@@ -22,7 +22,7 @@ type ResumeCardProps =
   | {
       type: "project";
       data: {
-        index: string;
+        index: number;
         projectName: string;
         sponsor: string;
         positionAndDates: RoleEntry[];
@@ -36,7 +36,7 @@ type ResumeCardProps =
   | {
       type: "experience";
       data: {
-        index: string;
+        index: number;
         workplace: string;
         positionAndDates: RoleEntry[];
         location?: string;
@@ -48,7 +48,7 @@ type ResumeCardProps =
   | {
       type: "leadership";
       data: {
-        index: string;
+        index: number;
         org: string;
         abbreviation: string;
         positionAndDates: RoleEntry[];

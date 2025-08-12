@@ -85,7 +85,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger, } from "@
 
 
 import { projectContent } from "@/content/projectsC/projectContent";
-import ResumeCard from "@/components/ui/ResumeCard";
+import ResumeCard from "@/components/ResumeCard";
 
 export default function ProjectsPage() {
   return (

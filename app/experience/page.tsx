@@ -10,7 +10,7 @@ import {
   CardContent,
   CardFooter,
 } from "@/components/ui/card";
-import ResumeCard from "@/components/ui/ResumeCard";
+import ResumeCard from "@/components/ResumeCard";
 
 export default function ExperiencePage() {
   return (
