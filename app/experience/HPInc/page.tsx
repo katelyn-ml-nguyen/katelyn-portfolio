@@ -7,7 +7,7 @@ import ImageCarousel from "@/components/ImageCarousel";
 import DetailsAccordion from "@/components/DetailsAccordion";
 
 
-export default function hpAccordion() {
+export default function hpPage() {
   return (
     <>
     <DetailsAccordion items={hpContent}/>

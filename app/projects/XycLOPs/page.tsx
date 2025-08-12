@@ -11,7 +11,7 @@ import ImageCarousel from "@/components/ImageCarousel";
 import DetailsAccordion from "@/components/DetailsAccordion";
 
 
-export default function xyclopsDetails() {
+export default function xyclopsPage() {
   return (
     <>
     <DetailsAccordion items={xyclopsContent}/>        

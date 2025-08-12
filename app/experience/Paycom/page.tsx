@@ -6,7 +6,7 @@ import { paycomContent, paycom_images } from '@/content/experienceC/paycomConten
 import DetailsAccordion from "@/components/DetailsAccordion";
 import ImageCarousel from "@/components/ImageCarousel";
 
-export default function Home() {
+export default function paycomPage() {
   return (
     <>
     <DetailsAccordion items={paycomContent}/>
