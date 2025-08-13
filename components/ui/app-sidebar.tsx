@@ -82,26 +82,22 @@ const items = [
 export function AppSidebar() {
   const { open } = useSidebar()
   return (
-    <Sidebar collapsible="icon">
+    <Sidebar collapsible="icon" className="pt-10">
       <SidebarContent>
         <SidebarGroup>
-          <SidebarGroupLabel className="text-lg justify-center dark:text-white">Katelyn M. L. Nguyen</SidebarGroupLabel>
-          <br/>
+          <SidebarGroupLabel className="flex text-lg justify-center dark:text-white">Katelyn M. L. Nguyen</SidebarGroupLabel>
+          
           <SidebarGroupContent>
             <SidebarMenu>
               {items.map((item) => (
                 <SidebarMenuItem key={item.title}>
-                  {/* <Tooltip> */}
-                    {/* <TooltipTrigger> */}
-                      <SidebarMenuButton asChild className="h-auto text-xl hover:text-3xl transition-all duration-300 ease-in-out">
-                        <a href={item.url}>
-                          <item.icon />
-                          <span>{item.title}</span>
-                        </a>
-                      </SidebarMenuButton>
-                    {/* </TooltipTrigger> */}
-                    {/* <TooltipContent>{item.title}</TooltipContent> */}
-                  {/* </Tooltip> */}
+                  
+                  <SidebarMenuButton asChild className="h-auto text-xl hover:text-3xl transition-all duration-300 ease-in-out">
+                    <a href={item.url}>
+                      <item.icon />
+                      <span>{item.title}</span>
+                    </a>
+                  </SidebarMenuButton>
 
                   {/* <img src={item.picture}></img> */}
                 </SidebarMenuItem>

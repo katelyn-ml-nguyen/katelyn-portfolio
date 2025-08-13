@@ -7,6 +7,7 @@ import { AppSidebar } from "@/components/ui/app-sidebar"
 import AnimatedIntro from '@/components/ui/animations/AnimatedIntro'
 
 import SiteFooter from "@/components/SiteFooter"
+import { SidebarTopBar } from '@/components/TopBar';
 
 export default function LayoutContent({
   children,
@@ -39,24 +40,27 @@ export default function LayoutContent({
           disableTransitionOnChange
         >
           <SidebarProvider>
+            
+            {/* <div className='z-100'> */}
             <AppSidebar />
+            {/* </div> */}
+
 
             {/* Mobile Footer inside Sidebar */}
             {/* <div className="block md:hidden px-4 py-6">
               <SiteFooter />
-            </div> */}
+              </div> */}
 
             <main className="w-full">
-              <SidebarTrigger />
+              <SidebarTopBar />
+              {/* <SidebarTrigger /> */}
 
               {/* Your original children layout stays untouched */}
               {children}
 
               {/* Desktop Footer centered to content */}
-              <div className="hidden md:block mt-10">
-                <div className="max-w-4xl mx-auto px-4">
-                  <SiteFooter />
-                </div>
+              <div className="hidden md:block mt-10 max-w-4xl mx-auto px-4">
+                <SiteFooter />
               </div>
             </main>
           </SidebarProvider>

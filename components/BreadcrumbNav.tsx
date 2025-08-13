@@ -39,7 +39,7 @@ export default function BreadcrumbNav() {
   ];
 
   return (
-    <Breadcrumb className="flex items-center gap-2 list-none m-5">
+    <Breadcrumb className="flex items-center gap-2 list-none m-5 mt-15">
       {breadcrumbsToShow.map((crumb, index) => (
         <React.Fragment key={index}>
           <BreadcrumbItem className="flex items-center">
