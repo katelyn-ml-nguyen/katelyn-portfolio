@@ -27,7 +27,7 @@ export function ThemeToggle() {
           Toggle Theme
         </Button>
       </DropdownMenuTrigger>
-      <DropdownMenuContent className="w-full" align="end">
+      <DropdownMenuContent className="w-full" align="center">
         <DropdownMenuItem onClick={() => setTheme("light")}>
           Light
         </DropdownMenuItem>

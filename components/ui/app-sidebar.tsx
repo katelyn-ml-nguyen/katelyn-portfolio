@@ -13,10 +13,11 @@ import {
   SidebarMenuButton,
   SidebarMenuItem,
 } from "@/components/ui/sidebar"
-import { ThemeToggle } from "./theme-toggle"
+import { ThemeToggle } from "../ThemeToggle"
 import { useSidebar } from "@/components/ui/sidebar"
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
 import SiteFooter from "../SiteFooter"
+import HowdyButton from "../HowdyButton"
 
 
 // Menu items.
@@ -106,6 +107,10 @@ export function AppSidebar() {
           </SidebarGroupContent>
           <br/>
                 { open && <ThemeToggle /> }
+                
+      {/* <div className="w-full"> */}
+        { open && <HowdyButton /> }
+      {/* </div> */}
         </SidebarGroup>
       </SidebarContent>
       <SidebarFooter>
