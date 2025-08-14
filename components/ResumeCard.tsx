@@ -65,7 +65,7 @@ const ResumeCard: React.FC<ResumeCardProps> = ({ type, data }) => {
       return (
         <>
           <CardTitle className="text-lg font-semibold">{data.projectName}</CardTitle>
-          <CardDescription className="text-sm text-muted-foreground">
+          <CardDescription className="text-sm text-muted-foreground dark:text-white">
             <div className="pb-3 italic dark:text-white">{data.sponsor}</div>
             {data.positionAndDates.map((entry, i) => (
               <div
@@ -73,11 +73,11 @@ const ResumeCard: React.FC<ResumeCardProps> = ({ type, data }) => {
                 className="flex flex-col md:flex-row md:justify-between md:items-center my-3 md:my-0"
               >
                 <i className="text-sm">{entry.pos}</i>
-                <i className="text-sm text-muted-foreground md:text-right">{entry.date}</i>
+                <i className="text-sm text-muted-foreground md:text-right dark:text-white">{entry.date}</i>
               </div>
             ))}
             {data.location && (
-              <div className="text-xs text-muted-foreground mt-1">{data.location}</div>
+              <div className="text-xs text-muted-foreground mt-1 dark:text-white/60">{data.location}</div>
             )}
           </CardDescription>
         </>
@@ -88,18 +88,18 @@ const ResumeCard: React.FC<ResumeCardProps> = ({ type, data }) => {
       return (
         <>
           <CardTitle className="text-lg font-semibold">{data.workplace}</CardTitle>
-          <CardDescription className="text-sm text-muted-foreground">
+          <CardDescription className="text-sm text-muted-foreground dark:text-white">
             {data.positionAndDates.map((entry, i) => (
               <div
                 key={i}
                 className="flex flex-col md:flex-row md:justify-between md:items-center my-3 md:my-0"
               >
                 <i className="text-sm">{entry.pos}</i>
-                <i className="text-sm text-muted-foreground md:text-right">{entry.date}</i>
+                <i className="text-sm text-muted-foreground md:text-right dark:text-white">{entry.date}</i>
               </div>
             ))}
             {data.location && (
-              <div className="text-xs text-muted-foreground mt-1">{data.location}</div>
+              <div className="text-xs text-muted-foreground mt-1 dark:text-white/60">{data.location}</div>
             )}
           </CardDescription>
         </>
@@ -112,18 +112,18 @@ const ResumeCard: React.FC<ResumeCardProps> = ({ type, data }) => {
           <CardTitle className="text-lg font-semibold">
             {data.org} ({data.abbreviation})
           </CardTitle>
-          <CardDescription className="text-sm text-muted-foreground">
+          <CardDescription className="text-sm text-muted-foreground dark:text-white">
             {data.positionAndDates.map((entry, i) => (
               <div
                 key={i}
                 className="flex flex-col md:flex-row md:justify-between md:items-center my-3 md:my-0"
               >
                 <i className="text-sm">{entry.pos}</i>
-                <i className="text-sm text-muted-foreground md:text-right">{entry.date}</i>
+                <i className="text-sm text-muted-foreground md:text-right dark:text-white">{entry.date}</i>
               </div>
             ))}
             {data.location && (
-              <div className="text-xs text-muted-foreground mt-1">{data.location}</div>
+              <div className="text-xs text-muted-foreground mt-1 dark:text-white/60">{data.location}</div>
             )}
           </CardDescription>
         </>
