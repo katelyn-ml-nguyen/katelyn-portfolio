@@ -59,9 +59,9 @@ const SiteFooter: React.FC = () => {
           <div className="flex justify-center md:justify-start space-x-4 md:space-x-2 py-1 gap-4">
             { contact_items.map((item, i) => {
               return (
-                <>
+                <div key={i}>
                 <TooltipProvider>
-                <Tooltip key={i}>
+                <Tooltip >
                   <TooltipTrigger asChild>
                     <a
                       href={item.link}
@@ -75,7 +75,7 @@ const SiteFooter: React.FC = () => {
                   </TooltipContent>
                 </Tooltip>
                 </TooltipProvider>
-                </>
+                </div>
               )
             })}
           </div>
