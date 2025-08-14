@@ -1,8 +1,29 @@
 import React from "react";
+
 import { Separator } from "@/components/ui/separator";
-import { Button } from "@/components/ui/button";
-import { Instagram, Link, Linkedin, } from "lucide-react";
+import { Instagram, Link, Linkedin, Mail, Phone, } from "lucide-react";
+import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip"
+
 import { CopyContact } from "./CopyContact";
+
+export const contact_items = [
+  {
+    name: "LinkedIn",
+    logo: (<Linkedin />),
+    link: "http://www.linkedin.com/in/katelyn-ml-nguyen",
+  },
+  {
+    name: "Instagram",
+    logo: (<Instagram />),
+    link: "https://instagram.com/k.n2102",
+  },
+  {
+    name: "Linktree",
+    logo: (<Link />),
+    link: "https://linktr.ee/katelyn.ml.nguyen",
+  },
+];
+
 
 const SiteFooter: React.FC = () => {
   return (
@@ -15,19 +36,17 @@ const SiteFooter: React.FC = () => {
         
         <div className="my-4 md:my-0 md:space-y-2">
           <h3 className="text-lg space-y-0 font-semibold">Get in Touch!</h3>
-            <div className="hidden md:block">
-                {/* <p><strong>Phone:</strong> (281) 853-5568</p> */}
-                {/* <p><strong>Email:</strong> katelyn.ml.nguyen@gmail.com</p> */}
-                <strong>Phone: </strong> <CopyContact value="(123) 456-7890" type="phone" />
+            <div className="hidden md:block ">
+                {/* <strong>Phone: </strong>  */}
+                <Phone className="inline-block"/> <CopyContact value="(281) 853-5568" type="phone" />
                 <br/>
-                <strong>Email: </strong><CopyContact value="hello@example.com" type="email" />
+                {/* <strong>Email: </strong> */}
+                <Mail className="inline-block"/> <CopyContact value="katelyn.ml.nguyen@gmail.com" type="email" />
             </div>
             <div className="block md:hidden">
-                {/* <div>(281) 853-5568</div> */}
-                {/* <div>katelyn.ml.nguyen@gmail.com</div> */}
-                <CopyContact value="(123) 456-7890" type="phone" />
+                <CopyContact value="(281) 853-5568" type="phone" />
                 <br/>
-                <CopyContact value="hello@example.com" type="email" />
+                <CopyContact value="katelyn.ml.nguyen@gmail.com" type="email" />
             </div>
         </div>
 
@@ -37,31 +56,28 @@ const SiteFooter: React.FC = () => {
         
         <div className="my-4 md:my-0 md:space-y-2">
           <h3 className="text-lg font-semibold">Connect With Me!</h3>
-          <div className="flex justify-center md:justify-start space-x-4 md:space-x-2 py-1">
-            <Button variant="outline" className="dark:hover:bg-cyan-800 dark:hover:text-teal-300">
-                <div className="hidden md:block">
-                    <a href="http://www.linkedin.com/in/katelyn-ml-nguyen" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                </div>
-                <div className="block md:hidden">
-                    <a href="http://www.linkedin.com/in/katelyn-ml-nguyen" target="_blank" rel="noopener noreferrer"><Linkedin /></a>
-                </div>
-            </Button>
-            <Button variant="outline" className="dark:hover:bg-cyan-800 dark:hover:text-teal-300">
-                <div className="hidden md:block">
-                    <a href="https://instagram.com/k.n2102" target="_blank" rel="noopener noreferrer">Instagram</a>
-                </div>
-                <div className="block md:hidden">
-                    <a href="https://instagram.com/k.n2102" target="_blank" rel="noopener noreferrer"><Instagram /></a>
-                </div>
-            </Button>
-            <Button variant="outline" className="dark:hover:bg-cyan-800 dark:hover:text-teal-300">
-                <div className="hidden md:block">
-                    <a href="https://linktr.ee/katelyn.ml.nguyen" target="_blank" rel="noopener noreferrer">Linktree</a>
-                </div>
-                <div className="block md:hidden">
-                    <a href="https://linktr.ee/katelyn.ml.nguyen" target="_blank" rel="noopener noreferrer"><Link /></a>
-                </div>
-            </Button>
+          <div className="flex justify-center md:justify-start space-x-4 md:space-x-2 py-1 gap-4">
+            { contact_items.map((item, i) => {
+              return (
+                <>
+                <TooltipProvider>
+                <Tooltip key={i}>
+                  <TooltipTrigger asChild>
+                    <a
+                      href={item.link}
+                      className="text-sm text-muted-foreground hover:text-foreground dark:text-white dark:hover:text-cyan-300 transition-colors cursor-pointer"
+                    >
+                      {item.logo}
+                    </a>
+                  </TooltipTrigger>
+                  <TooltipContent side="bottom" align="center" className="text-xs">
+                    {item.name}
+                  </TooltipContent>
+                </Tooltip>
+                </TooltipProvider>
+                </>
+              )
+            })}
           </div>
         </div>
       </div>
