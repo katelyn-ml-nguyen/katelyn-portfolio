@@ -8,7 +8,7 @@ import { Card, CardHeader, CardContent, CardFooter } from "@/components/ui/card"
 export default function ContactPage() {
   return (
     <>
-    <div className="max-w-3xl mx-auto px-4 py-10">
+    <div className="max-w-3xl mx-auto px-4 py-20">
       <h1 className="text-4xl font-bold mb-6 text-center">📬 Contact Me!</h1>
 
       <Card>
