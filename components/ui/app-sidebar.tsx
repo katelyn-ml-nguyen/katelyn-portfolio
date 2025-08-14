@@ -1,6 +1,6 @@
 'use client'
 
-import { FolderOpenDot, ChartSpline, Home, HandHeart, KeySquare, MailPlus } from "lucide-react"
+import { FolderOpenDot, ChartSpline, Home, HandHeart, KeySquare, MailPlus, Puzzle } from "lucide-react"
 
 import {
   Sidebar,
@@ -66,12 +66,18 @@ const items = [
     icon: FolderOpenDot,
     picture: "tamu_acceptance.jpg",
   },
-  {
-    title: "Service",
-    url: "/service",
-    icon: HandHeart,
-    picture: "tamu_acceptance.jpg",
-  },
+  // {
+  //   title: "Service",
+  //   url: "/service",
+  //   icon: HandHeart,
+  //   picture: "tamu_acceptance.jpg",
+  // },
+  // {
+  //   title: "Puzzle",
+  //   url: "/puzzle",
+  //   icon: Puzzle,
+  //   picture: "",
+  // },
   {
     title: "Contact",
     url: "/contact",
