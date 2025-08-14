@@ -21,7 +21,7 @@ interface ImageCarouselProps {
 const ImageCarousel: React.FC<ImageCarouselProps> = ({ images }) => {
   return (
     <Carousel
-      className="size-fit max-w-5/8 md:max-w-100 mx-auto"
+      className="size-fit max-w-5/8 md:max-w-100 mx-auto mb-10"
       plugins={[Autoplay({ playOnInit: true, delay: 5000 })]}
       opts={{ loop: true }}
     >
