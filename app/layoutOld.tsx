@@ -11,7 +11,7 @@ import { AppSidebar } from "@/components/ui/app-sidebar"
 import "./globals.css";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb"
 import { Label } from "@/components/ui/label"
-import AnimatedIntro from '@/components/ui/animations/AnimatedIntro'
+import AnimatedIntro from '@/components/animations/AnimatedIntro'
 
 
 const outfit = Outfit({

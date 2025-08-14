@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import AnimatedIntro from '@/components/ui/animations/AnimatedIntro'
+import AnimatedIntro from '@/components/animations/AnimatedIntro'
 import { Button } from './ui/button'
 
 export default function HowdyButton() {

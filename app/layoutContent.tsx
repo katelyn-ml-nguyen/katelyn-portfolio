@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import { ThemeProvider } from "@/components/theme-provider";
 import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar"
 import { AppSidebar } from "@/components/ui/app-sidebar"
-import AnimatedIntro from '@/components/ui/animations/AnimatedIntro'
+import AnimatedIntro from '@/components/animations/AnimatedIntro'
 
 import SiteFooter from "@/components/SiteFooter"
 import { SidebarTopBar } from '@/components/TopBar';

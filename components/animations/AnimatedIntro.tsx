@@ -37,7 +37,8 @@ export default function AnimatedIntro({ onComplete }: { onComplete: () => void }
       {isVisible && (
         <motion.div
           initial={{ y: '100vh' }}
-          animate={{ y: 0 }}
+          // animate={{ y: 0 }}
+          animate={isExiting ? { y: '-100vh' } : { y: 0 }}
           exit={{ y: '-100vh' }}
           transition={{ duration: 1.5, ease: 'easeOut' }}
           onAnimationComplete={() => {
@@ -46,8 +47,7 @@ export default function AnimatedIntro({ onComplete }: { onComplete: () => void }
               onComplete()
             }
           }}
-          animate={isExiting ? { y: '-100vh' } : { y: 0 }}
-          className="fixed top-0 left-0 w-full h-screen bg-black/70 z-50 flex flex-col items-center justify-center"
+          className="fixed top-0 left-0 w-full h-screen bg-black/70 z-200 flex flex-col items-center justify-center"
         >
           <motion.h1
             initial={{ opacity: 0 }}
