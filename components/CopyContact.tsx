@@ -24,6 +24,7 @@ export function CopyContact({ value, type }: CopyContactProps) {
   }
 
   const href = type === "phone" ? `tel:${value}` : `mailto:${value}`
+  // const compName = type === "phone" ? "phone number" : "email"
 
   return (
     <TooltipProvider>
@@ -38,7 +39,7 @@ export function CopyContact({ value, type }: CopyContactProps) {
           </a>
         </TooltipTrigger>
         <TooltipContent side="top" align="center">
-          Click to copy
+          Click to copy!
         </TooltipContent>
       </Tooltip>
     </TooltipProvider>

@@ -8,17 +8,17 @@ import { CopyContact } from "./CopyContact";
 
 export const contact_items = [
   {
-    name: "LinkedIn",
+    name: "LinkedIn!",
     logo: (<Linkedin />),
     link: "http://www.linkedin.com/in/katelyn-ml-nguyen",
   },
   {
-    name: "Instagram",
+    name: "Instagram!",
     logo: (<Instagram />),
     link: "https://instagram.com/k.n2102",
   },
   {
-    name: "Linktree",
+    name: "Linktree!",
     logo: (<Link />),
     link: "https://linktr.ee/katelyn.ml.nguyen",
   },
