@@ -5,7 +5,16 @@ export const battleship_images = [
     },
 ];
 
-import { SubpageAccordionItemType } from "@/types/accordionTypes";
+
+export const discordThread = [
+  { text: 'Hey, how are you?', date: 'Aug 15, 8:00 AM', side: 'left' },
+  { text: 'Doing great! Check this out:', date: 'Aug 15, 8:01 AM', side: 'right' },
+  { image: 'https://via.placeholder.com/150', date: 'Aug 15, 8:01 AM', side: 'right' },
+  { text: 'Nice pic!', date: 'Aug 15, 8:02 AM', side: 'left' },
+];
+
+
+import { SubpageAccordionItemType } from "@/types/types";
 
 export const battleshipContent: SubpageAccordionItemType[] = [
   {

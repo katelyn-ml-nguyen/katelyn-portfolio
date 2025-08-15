@@ -5,7 +5,7 @@ export const ms_images = [
   },
 ]
 
-import { SubpageAccordionItemType } from "@/types/accordionTypes";
+import { SubpageAccordionItemType } from "@/types/types";
 
 export const msContent: SubpageAccordionItemType[] = [
   {

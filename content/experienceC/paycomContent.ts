@@ -5,7 +5,7 @@ export const paycom_images = [
   },
 ]
 
-import { SubpageAccordionItemType } from "@/types/accordionTypes";
+import { SubpageAccordionItemType } from "@/types/types";
 
 export const paycomContent: SubpageAccordionItemType[] = [
   {
