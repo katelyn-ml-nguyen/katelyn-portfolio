@@ -28,7 +28,17 @@ export const battleshipContent: SubpageAccordionItemType[] = [
       {
         type: "paragraph",
         text: "",
-      }
+      },
+      {
+        type: "subtitle",
+        text: "Course Requirements",
+      },
+      {
+        type: "paragraph",
+        text: "This project was done for my CSCE 462 Microcomputer Systems class taught by Dr. Jyh Liu. "
+        + "In order to pass the class, we were required to design a project that had hardware, software, and physical components. "
+        + "", //TODO: FINISH THIS PAGE OF BATTLESHIP CONTENT
+      },
     ],
   },
   {
@@ -37,74 +47,81 @@ export const battleshipContent: SubpageAccordionItemType[] = [
     content: [
       {
         type: "subtitle",
-        text: "Meeting Structure",
+        text: "Project Proposal Documentation",
       },
       {
         type: "paragraph",
-        text: "Our team held scrum meetings three times a week, plus a weekly meeting with the instructors to stay aligned with course content, and a weekly meeting with our sponsor to stay aligned with sponsor requirements."
-        + "I typically took notes about each of our meetings and maintained evolving documentation (Please see the 'Additional Project Resources' sections and locate the 'Weekly Progress Report' link!).",
+        text: "In order to begin working on our project idea, we had to first make a concise, one-page project proposal, which our professor called a 'One-Pager'. "
+        + "We were tasked with keeping the content as technical and precise as we could. "
+        + "Once the one-page was approved, we were tasked with expanding upon it in further detail in a Work Plan document. "
+        + "The Work Plan also included a Bill Of Materials (BOM) that must also be approved in order for us to receive a reimbursement from the Computer Engineering department. ",
+      },
+      {
+        type: "link",
+        text: "One-Pager",
+        href: "https://docs.google.com/document/d/1mqnCADMQOZPg9H7EOZeQ7f17QZxAvbJC/edit?usp=sharing&ouid=100400106927619132279&rtpof=true&sd=true",
+      },
+      {
+        type: "link",
+        text: "Work Plan",
+        href: "https://docs.google.com/document/d/1hinJUnV21lgtDVvjDS5sUbA1YxahyI9h/edit?usp=sharing&ouid=100400106927619132279&rtpof=true&sd=true",
+      },
+      {
+        type: "link",
+        text: "Bill of Materials Sheet",
+        href: "https://docs.google.com/spreadsheets/d/1yM0EJl83_a7dyZQIwtyAcDLX0oKKryALxdhJEQiyrNU/edit?usp=sharing",
+      },
+      {
+        type: "link",
+        text: "Bill of Materials Document",
+        href: "https://docs.google.com/document/d/1jvwsJlC5EBEBVixF6hTnQEsf5i-d-cS8/edit?usp=sharing&ouid=100400106927619132279&rtpof=true&sd=true",
       },
       {
         type: "subtitle",
-        text: "About our Meetings",
+        text: "Discord Thread Updates",
+      },
+      
+      {
+        type: "paragraph",
+        text: "Our professor kept track of our outside-of-class progress by having us message our updates within a thread on our classroom Discord server. I kept a record of all our messages in the document linked below. ",
+      },
+      {
+        type: "link",
+        text: "",
       },
       {
         type: "paragraph",
-        text: "On Mondays, Wednesdays, and Fridays, our team met up in-person to discuss what we will go over in the meeting, what we had accomplished since we last met, whether or not we completed our tasks from the previous scrum meeting, our goal for the upcoming days, and the newest assignments for each team member. "
-        + "We typically either met up in the Zachry Engineering Building (ZACH), at one of our apartment's study lounges, or at the Engineering Activities Buildings (EAB-A). ",
-      },
-      {
-        type: "paragraph",
-        text: "On Fridays, we participated in short in-person meetings with our instructors in the EAB-A building. We typically went over course-related requirements-- things we needed complete in order to pass the class and graduate.",
-      },
-      {
-        type: "paragraph",
-        text: "Also on Fridays, our team met up with our sponsor over zoom. We had a bank of questions regarding our project requirements that accumulated throughout the week and utilized this time to get insights from our sponsor. He would also provide us valuable resources that would help in our development process, such as real circuit designs Sandia National Laboratories uses in production.",
+        text: "",
       },
       
       {
         type: "subtitle",
-        text: "Agile and Waterfall",
+        text: "",
       },
       {
         type: "paragraph",
-        text: "Our team utilized a combination of elements from different development methodology such as Agile and Waterfall. We had a designated scrum master and divided our timeline into sprints, while also setting our initial sprint to be pure planning, designing, and requirements outlining.",
+        text: "",
       },
       {
         type: "paragraph",
-        text: "Since we knew the rough timeline we had available until our project showcases (which would occur a couple weeks prior to final exams and graduation), we had three total sprints. ",
+        text: "",
+      },
+      {
+        type: "paragraph",
+        text: "",
       },
       
       {
         type: "subtitle",
-        text: "Sprints",
+        text: "",
       },
       {
         type: "paragraph",
-        text: "Sprint 1 consisted of research to help us gain insights about what our tech stack should be, initialization of classwork items such as reports and documents, and setting up our meeting schedule between all the necessary party members."
-        + "We also utilized this time to set up our sprint backlog of all the tasks we needed to complete. "
-        + "", // TODO: FINISH WRITING ABOUT THE SPRINT BREAKDOWN
+        text: "",
       },
       {
         type: "paragraph",
-        text: "Sprint 2 saw ",
-      },
-      {
-        type: "paragraph",
-        text: "Sprint 3 saw ",
-      },
-      
-      {
-        type: "subtitle",
-        text: "Tools Used",
-      },
-      {
-        type: "paragraph",
-        text: "We used Sandia National Laboratories' open-source circuit simulator Xyce. We coded largely in Python, using it for both our front- and back-ends. More specifically, we used Tkinter for our front-end UI development, and the SciPy library's algorithms for optimization.",
-      },
-      {
-        type: "paragraph",
-        text: "I would also like to note that we did not use machine learning algorithms for circuit optimization. We used SciPy's dogbox method for minimization within their least squares and interpolation algorithms.",
+        text: "",
       },
     ],
   },
@@ -154,17 +171,12 @@ export const battleshipContent: SubpageAccordionItemType[] = [
       {
         type: "link",
         text: "Final Presentation Slideshow",
-        href: "https://docs.google.com/presentation/d/1u8NW42FTFYZRT75kESCqeuQM83_ZrmoW/edit?usp=sharing&ouid=100400106927619132279&rtpof=true&sd=true",
-      },
-      {
-        type: "link",
-        text: "Demo Video",
-        href: "https://drive.google.com/file/d/1M_sv_bApVG55YR2vqh-rWqJ2fyWJ0a0e/view?usp=drive_link",
+        href: "https://docs.google.com/presentation/d/1WvAlywNbBmLIW2rLJGiBXCnZTRvw6pos8c7uceH3OcU/edit?usp=sharing",
       },
       {
         type: "link",
         text: "Project Report",
-        href: "https://drive.google.com/file/d/1PBvKULrQyHbyncvYPYCDkV2vuuHveak4/view?usp=sharing",
+        href: "https://docs.google.com/document/d/1ScqpzgBxtrUW6345zM8JWQdqTwTJbkjvDjBuADLDge4/edit?usp=sharing",
       },
       
       {

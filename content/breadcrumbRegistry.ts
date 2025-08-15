@@ -47,6 +47,7 @@ export const breadcrumbRegistry: {
     crumbs: [
       { label: "XycLOps", href: "/projects/XycLOps" },
       { label: "Digital Battleship", href: "/projects/digitalBattleship" },
+      { label: "Discord Threads", href: "/projects/digitalBattleship/DiscordThreads" },
       { label: "Point of Sales System", href: "/projects/POS" },
       { label: "License Manager System & Inventory Manager System", href: "/projects/LicensingInventory" },
       // Add more subpages here

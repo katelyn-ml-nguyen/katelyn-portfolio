@@ -19,6 +19,64 @@
   @apply bg-cyan-800 text-teal-300;
 }
 
+
+.message-row {
+  display: flex;
+  margin: 10px;
+}
+
+.message-row.left {
+  justify-content: flex-start;
+}
+
+.message-row.right {
+  justify-content: flex-end;
+}
+
+.bubble {
+  max-width: 60%;
+  padding: 10px;
+  border-radius: 15px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.bubble.left {
+  background-color: #e0e0e0;
+  color: #000;
+  align-items: flex-start;
+}
+
+.bubble.right {
+  background-color: #007aff;
+  color: #fff;
+  align-items: flex-end;
+}
+
+.message-text {
+  margin: 0;
+}
+
+.message-date {
+  font-size: 0.75rem;
+  opacity: 0.6;
+  align-self: flex-end;
+}
+
+.message-image {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.message-video {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+
+
 :root {
   --background: oklch(0.9816 0.0017 247.8390);
   --foreground: oklch(0.1649 0.0352 281.8285);
