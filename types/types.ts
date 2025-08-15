@@ -18,3 +18,9 @@ export type MessageProps = {
   image?: string;
   video?: string;
 };
+
+export type BreadcrumbNode = {
+  label: string;
+  href: string;
+  children?: BreadcrumbNode[];
+};

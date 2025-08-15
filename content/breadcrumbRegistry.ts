@@ -19,15 +19,14 @@
 //   // Add more as needed
 // };
 
-export const breadcrumbRegistry: {
-  [base: string]: {
-    label: string;
-    crumbs: { label: string; href: string }[];
-  };
-} = {
+
+import { BreadcrumbNode } from "@/types/types"
+
+export const breadcrumbRegistry: { [base: string]: BreadcrumbNode } = {
   "/experience": {
     label: "Experience",
-    crumbs: [
+    href: "/experience",
+    children: [
       { label: "Paycom", href: "/experience/Paycom" },
       { label: "HP Inc.", href: "/experience/HPInc" },
       { label: "MS Directional", href: "/experience/MSDirectional" },
@@ -36,7 +35,8 @@ export const breadcrumbRegistry: {
   },
   "/leadership": {
     label: "Leadership",
-    crumbs: [
+    href: "/leadership",
+    children: [
       { label: "IEEE-HKN", href: "/leadership/HKN" },
       { label: "VSA", href: "/leadership/VSA" },
       // Add more subpages here
@@ -44,10 +44,15 @@ export const breadcrumbRegistry: {
   },
   "/projects": {
     label: "Projects",
-    crumbs: [
+    href: "/projects",
+    children: [
       { label: "XycLOps", href: "/projects/XycLOps" },
-      { label: "Digital Battleship", href: "/projects/digitalBattleship" },
-      { label: "Discord Threads", href: "/projects/digitalBattleship/DiscordThreads" },
+      { label: "Digital Battleship", 
+        href: "/projects/digitalBattleship", 
+        children: [
+          { label: "Discord Threads", href: "/projects/digitalBattleship/discordThreads" },
+        ]
+       },
       { label: "Point of Sales System", href: "/projects/POS" },
       { label: "License Manager System & Inventory Manager System", href: "/projects/LicensingInventory" },
       // Add more subpages here

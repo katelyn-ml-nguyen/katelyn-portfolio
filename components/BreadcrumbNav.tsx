@@ -1,41 +1,37 @@
 'use client';
 import React from 'react';
-
-import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbSeparator } from '@/components/ui/breadcrumb'; // adjust to your actual import
+import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbSeparator } from '@/components/ui/breadcrumb';
 import { usePathname } from 'next/navigation';
-
 import { breadcrumbRegistry } from "@/content/breadcrumbRegistry";
+
+function resolveBreadcrumbTrail(path: string): { label: string; href: string }[] {
+  const segments = path.split("/").filter(Boolean);
+  const trail: { label: string; href: string }[] = [];
+
+  let currentPath = "";
+  let currentNode = breadcrumbRegistry[`/${segments[0]}`];
+
+  if (!currentNode) return trail;
+
+  trail.push({ label: currentNode.label, href: currentNode.href });
+  currentPath = currentNode.href;
+
+  for (let i = 1; i < segments.length; i++) {
+    currentPath += `/${segments[i]}`;
+    const child = currentNode.children?.find(c => c.href === currentPath);
+    if (!child) break;
+    trail.push({ label: child.label, href: child.href });
+    currentNode = child;
+  }
+
+  return trail;
+}
 
 export default function BreadcrumbNav() {
   const pathname = usePathname();
-
-  // All breadcrumb lists mapped to their base paths
-  const allBreadcrumbs = Object.entries(breadcrumbRegistry).map(([base, { label, crumbs }]) => ({
-    base,
-    label,
-    crumbs,
-  }));
-
-
-  // Find the best matching section
-  const matchedSection = allBreadcrumbs
-    .filter(section => pathname.startsWith(section.base))
-    .sort((a, b) => b.base.length - a.base.length)[0]; // longest match
-
-  // Filter out crumbs that are '/' or the base itself
-  const activeSub = matchedSection?.crumbs
-    .filter(crumb =>
-      pathname.startsWith(crumb.href) &&
-      crumb.href !== '/' &&
-      crumb.href !== matchedSection.base
-    )
-    .sort((a, b) => b.href.length - a.href.length)[0];
-
-  // Build the breadcrumb trail
   const breadcrumbsToShow = [
     { label: 'Home', href: '/' },
-    ...(matchedSection ? [{ label: matchedSection.label, href: matchedSection.base }] : []),
-    ...(activeSub ? [activeSub] : []),
+    ...resolveBreadcrumbTrail(pathname),
   ];
 
   return (
