@@ -4,22 +4,12 @@ import {
   AccordionItem,
   AccordionTrigger,
   AccordionContent,
-} from "@/components/ui/accordion"; // Adjust import paths as needed
+} from "@/components/ui/accordion";
 
-type ContentBlock = {
-  type: "subtitle" | "paragraph" | "image" | "link";
-  text: string;
-  href?: string;
-};
-
-type AccordionItemData = {
-  value: string;
-  title: string;
-  content: ContentBlock[];
-};
+import { SubpageAccordionItemType, MessageProps } from '@/types/types'
 
 interface DetailsAccordionProps {
-  items: AccordionItemData[];
+  items: SubpageAccordionItemType[];
 }
 
 const DetailsAccordion: React.FC<DetailsAccordionProps> = ({ items }) => {
@@ -50,7 +40,7 @@ const DetailsAccordion: React.FC<DetailsAccordionProps> = ({ items }) => {
                 case "link":
                   return (
                     <div key={i} className="mb-4">
-                    <a href={block.href || block.text} target="_blank" className="text-sm text-violet-500 hover:underline" rel="noopener noreferrer">{block.text}</a>
+                    <a href={block.href || block.text} target={block.target ?? "_blank"} className="text-sm text-violet-500 hover:underline" rel="noopener noreferrer">{block.text}</a>
                     </div>
                   );
                 default:
