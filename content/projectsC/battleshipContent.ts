@@ -85,13 +85,16 @@ export const battleshipContent: SubpageAccordionItemType[] = [
         type: "paragraph",
         text: "Our professor kept track of our outside-of-class progress by having us message our updates within a thread on our classroom Discord server. I kept a record of all our messages in the document linked below. ",
       },
+    //   {
+    //     type: "link",
+    //     text: "Interactive Discord Thread",
+    //     href: "/projects/digitalBattleship/discordThreads",
+    //     target: "_self",
+    //   },
       {
         type: "link",
-        text: "",
-      },
-      {
-        type: "paragraph",
-        text: "",
+        text: "Documented Discord Thread",
+        href: "https://docs.google.com/document/d/1loZ5OSn4EIN7xhNgw4u3naLddmZ8tG8zt9OWgMxCLS8/edit?usp=sharing"
       },
       
       {
@@ -122,108 +125,6 @@ export const battleshipContent: SubpageAccordionItemType[] = [
       {
         type: "paragraph",
         text: "",
-      },
-    ],
-  },
-  {
-    value: "item-3",
-    title: "My Contribution",
-    content: [
-      {
-        type: "subtitle",
-        text: "Sprint 1 Tasks",
-      },
-      {
-        type: "paragraph",
-        text: "Sprint 1 largely consisted of us doing high-level research to find outside resources that would help us with our project, as well as outline our backlog. "
-        + "A few of the things I worked on with the team were: a project proposal, a literary exploration to find outside resources, documented team meetings, contributed to our final project report (which we had started at the very beginning of the project timeline), created user stories, prototyped the application design, how users would interact with it, and how the back-end should function, and made a product backlog. "
-        + "Some of my individual tasks included: front-end for variable selection page, connect Xyce parsed class from back-end to the front-end, complete variable selection functionality with class. "
-        + "I was also tasked with adding functionality to the Optimization Window for Curve Fitting, including allowing the user to input functions such as linear, heaviside, and custom piecewise functions. ",
-      },
-      {
-        type: "subtitle",
-        text: "Sprint 2 Tasks",
-      },
-      {
-        type: "paragraph",
-        text: "I spent much of Sprint 2 either reviewing others' merge requests, conducting user studies, ", //TODO: FINISH WRITING MY TASKS
-      },
-    ],
-  },
-  {
-    value: "item-4",
-    title: "Poster",
-    content: [
-      {
-        type: "image",
-        text: "/xyclops_images/sandia-xyclops-poster.png",
-      },
-    ],
-  },  
-  {
-    value: "item-5",
-    title: "Additional Project Resources",
-    content: [
-      {
-        type: "subtitle",
-        text: "Presentation Materials"
-      },
-      {
-        type: "link",
-        text: "Final Presentation Slideshow",
-        href: "https://docs.google.com/presentation/d/1WvAlywNbBmLIW2rLJGiBXCnZTRvw6pos8c7uceH3OcU/edit?usp=sharing",
-      },
-      {
-        type: "link",
-        text: "Project Report",
-        href: "https://docs.google.com/document/d/1ScqpzgBxtrUW6345zM8JWQdqTwTJbkjvDjBuADLDge4/edit?usp=sharing",
-      },
-      
-      {
-        type: "subtitle",
-        text: "Project Development"
-      },
-      {
-        type: "link",
-        text: "Weekly Progress Report",
-        href: "https://docs.google.com/document/d/1b5OrinJAGZJZOmwto-Sf0ateSnzX2kteqpa-QQ_LN2s/edit?usp=sharing",
-      },
-      {
-        type: "link",
-        text: "Weekly Individual Contribution Report",
-        href: "https://docs.google.com/document/d/1Dkmhjfh3t9ROtVfgj5yQ6HN-HZBlPbXa2QfmqCz727E/edit?usp=sharing",
-      },
-      {
-        type: "subtitle",
-        text: "Code"
-      },
-      {
-        type: "link",
-        text: "GitHub Repository",
-        href: "https://www.google.com/url?q=https://github.com/jnuccitelli/csce483CapstoneSpring2025&sa=D&source=editors&ust=1754947637837106&usg=AOvVaw2RI8H7dpLW0UxBL4OANSjn",
-      },
-      {
-        type: "link",
-        text: "Code Overview and Explanations",
-        href: "https://drive.google.com/file/d/1jBP2sN03W8N1d1RQ6MeT7Jp5oN6vsYIv/view?usp=sharing",
-      },
-      {
-        type: "subtitle",
-        text: "User Manual"
-      },
-      {
-        type: "link",
-        text: "Distributable Executable User Manual",
-        href: "https://drive.google.com/file/d/1FGTWJNTMGUBICYK9jrX3-oK-4H-yAzYQ/view?usp=drive_link",
-      },
-      {
-        type: "subtitle",
-        text: "Future Implementations"
-      },
-      {
-        type: "link",
-        text: "The Future of XycLOps",
-        href: "https://drive.google.com/file/d/1_LMZz1YEIMcMrpzvhpL507wG5dhj6KQi/view?usp=drive_link",
       },
     ],
   },
