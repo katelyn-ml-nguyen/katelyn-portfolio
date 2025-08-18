@@ -7,11 +7,11 @@ export const battleship_images = [
 
 
 export const discordThread = [
-  { text: 'Hey, how are you?', date: 'Aug 15, 8:00 AM', side: 'left' },
-  { text: 'Doing great! Check this out:', date: 'Aug 15, 8:01 AM', side: 'right' },
-  { image: 'https://via.placeholder.com/150', date: 'Aug 15, 8:01 AM', side: 'right' },
-  { text: 'Nice pic!', date: 'Aug 15, 8:02 AM', side: 'left' },
-];
+  { subtitle: 'documentation completed', text: 'completed BOM and workplan. We plan on ordering parts soon, as soon as the BOM is approved.', date: 'Sep 28', side: 'right' },
+  { subtitle: 'parts ordered', text: 'during normal lecture time: ordered most of the parts. updated the BOM with whether or not we placed the order, who placed the order, expected delivery date, and links to PDFs of our receipts (only visible to Dr. Liu and our group members due to the inclusion of some confidential personal information)', date: 'Sep 30', side: 'right' },
+  { subtitle: 'parts ordered', text: 'ordered 8 position rotary switches', date: 'Oct 2', side: 'right' },
+  { subtitle: 'completed and uploaded block diagram of our system ', image: '/battleship_images/discordThreads_images/10_10_block_diagram.png', date: 'Oct 10', }
+]; //MAYBE TODO: finish recreating the discord thread. it looks ugly right now and might not be worth the work. couldn't get the subtitles to show up properly either. 
 
 
 import { SubpageAccordionItemType } from "@/types/types";

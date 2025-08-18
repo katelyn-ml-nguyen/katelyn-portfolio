@@ -12,6 +12,7 @@ export type SubpageAccordionItemType = {
 };
 
 export type MessageProps = {
+  subtitle: string;
   text?: string;
   date: string;
   side: 'left' | 'right';
