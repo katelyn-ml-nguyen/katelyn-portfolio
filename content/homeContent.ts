@@ -53,11 +53,23 @@ export const homeContent = [
         "Looking ahead, my overarching goal is to achieve success in any reputable company. "
             + "I aspire to be proud of the work I do and find joy in contributing to meaningful and impactful projects.",
     ],
-    image: {
-        imageFile: "future_career.png", //TODO: REPLACE IMAGE
-        imageAltText: "TODO: REPLACE IMAGE",
-    }
+    // image: {
+    //     imageFile: "future_career.png", //TODO: REPLACE IMAGE
+    //     imageAltText: "TODO: REPLACE IMAGE",
+    // }
   },
+//   {
+//     index: "item-4",
+//     title: "My Resume",
+//     paragraphs: [
+//         ""
+//     ],
+//     image: {
+//         imageFile: "katelyn_nguyen_resume_20250716.png",
+//         imageAltText: "Image of my Resume",
+//     },
+//     // link
+//   }
 ]
 
 // TEMPLATE ================================================

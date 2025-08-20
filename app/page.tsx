@@ -39,7 +39,9 @@ export default function Home() {
             </AccordionItem>
         ))}
         </Accordion>
+      <iframe src="katelyn_nguyen_resume_20250716.pdf" className="mx-auto md:w-6/10 min-h-100 p-5">
 
+      </iframe>
     </div>
   );
 }
