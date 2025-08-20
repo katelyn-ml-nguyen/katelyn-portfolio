@@ -40,8 +40,12 @@ const ImageCarousel: React.FC<ImageCarouselProps> = ({ images }) => {
           </CarouselItem>
         ))}
       </CarouselContent>
-      <CarouselPrevious />
-      <CarouselNext />
+      { images.length > 1 && (
+        <>
+        <CarouselPrevious />
+        <CarouselNext />
+        </>
+      )}
     </Carousel>
   );
 };
