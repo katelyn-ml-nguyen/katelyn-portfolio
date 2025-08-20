@@ -15,7 +15,8 @@ export function SidebarTopBar() {
       {/* {(isCollapsed || isMobile) && ( */}
         <div className="flex items-center gap-2">
           <div className="font-semibold text-lg dark:text-cyan-800"><ConfettiButton text="Katelyn M. L. Nguyen"/></div>
-          <a href="/"><img src="/linktree_logo_resume.png" alt="Logo" className="h-6 w-6" /> </a>
+          <a href="/"><img src="/website_logos/KN-circle-logo-black-transparent.png" alt="KN Logo" className="h-6 w-6 block dark:hidden" /> </a>
+          <a href="/"><img src="/website_logos/KN-circle-logo-blue-transparent.png" alt="KN Logo" className="h-6 w-6 hidden dark:block" /> </a>
           {/* TODO: need to make a dark mode logo... and make both logos have transparent backgrounds */}
         </div>
       {/* )} */}
