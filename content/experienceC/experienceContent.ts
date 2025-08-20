@@ -10,7 +10,7 @@ export const experienceContent = [
     ],
     location: "Irving, TX",
     skills: ["HTML", "CSS", "TailwindCSS", "PHP", "React", "Next.js", "MySQL", "C#"],
-    detailsLink: "/experience/Paycom",
+    // detailsLink: "/experience/Paycom",
     bullets: [
         "Currently in training and undergoing team placement!",
     ],
