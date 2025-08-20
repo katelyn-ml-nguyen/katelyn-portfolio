@@ -35,7 +35,7 @@ const SiteFooter: React.FC = () => {
       md:flex-row md:gap-10 text-center md:text-left">
         
         <div className="my-4 md:my-0 md:space-y-2">
-          <h3 className="text-lg space-y-0 font-semibold">Get in Touch!</h3>
+          <h3 className="text-lg space-y-0 font-semibold ">Get in Touch!</h3>
             <div className="hidden md:block ">
                 {/* <strong>Phone: </strong>  */}
                 <Phone className="inline-block"/> <CopyContact value="(281) 853-5568" type="phone" />
@@ -65,7 +65,7 @@ const SiteFooter: React.FC = () => {
                   <TooltipTrigger asChild>
                     <a
                       href={item.link}
-                      className="text-sm text-muted-foreground hover:text-foreground dark:text-white dark:hover:text-cyan-300 transition-colors cursor-pointer"
+                      className="text-sm text-muted-foreground hover:text-cyan-600 dark:text-white dark:hover:text-cyan-300 transition-colors cursor-pointer"
                     >
                       {item.logo}
                     </a>

@@ -33,7 +33,7 @@ export function CopyContact({ value, type }: CopyContactProps) {
           <a
             href={href}
             onClick={handleCopy}
-            className="text-sm text-muted-foreground hover:text-foreground dark:text-white dark:hover:text-cyan-300 transition-colors cursor-pointer"
+            className="text-sm text-muted-foreground hover:hover:text-cyan-600 dark:text-white dark:hover:text-cyan-300 transition-colors cursor-pointer"
           >
             {copied ? "Copied!" : value}
           </a>
