@@ -4,7 +4,7 @@ import "./globals.css";
 import LayoutContent from "./layoutContent";
 import SiteFooter from "@/components/SiteFooter";
 
-import KatelynLogo from '@/public/k_logo_black_bgr-removebg-preview.ico'
+import KNLogo from '@/public/website_logos/KN-logo-blue.png'
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -24,16 +24,25 @@ export const metadata: Metadata = {
   icons: {
     // icon: 'linktree_logo_resume.png',
     icon: 'k_logo_black_bgr-removebg-preview.ico',
+    // icon: '/website_logos/K-circle-logo-black-transparent-small.png',
   },
+  
+  // icons: [
+    // {
+    //   url: 'K-circle-logo-black-transparent-small.png',
+    //   type: "image/png",
+    // },
+  // ],
+
   // icons: [
   //   {
   //     rel: 'icon',
-  //     url: '/linktree_logo_resume.png',
+  //     url: 'website_logos/KN-logo-blue.png',
   //     media: '(prefers-color-scheme: light)',
   //   },
   //   {
   //     rel: 'icon',
-  //     url: '/linktree_logo_resume.png', /**TODO: Update this logo once i can make it white with transparent background */
+  //     url: 'website_logos/KN-logo-white.png', /**TODO: Update this logo once i can make it white with transparent background */
   //     media: '(prefers-color-scheme: dark)',
   //   },
   // ],
