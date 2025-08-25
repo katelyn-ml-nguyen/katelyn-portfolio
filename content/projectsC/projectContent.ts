@@ -111,7 +111,7 @@ export const projectContent = [
             },
         ],
         location: "Katy, TX",
-        detailsLink: "/projects/LicensingInventory",
+        detailsLink: "", ///projects/LicensingInventory
         bullets: [
             "Learned C#, XAML, and Windows Presentation Foundation (WPF) to engineer a desktop application licensing manager, ab initio",
             "Interfaced with Windows Registry and in-house computer security to monitor and authenticate users",
