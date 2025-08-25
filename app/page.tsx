@@ -18,6 +18,7 @@ export default function Home() {
 
 
       <br/><br/>
+      <h1 className="text-slate font-semibold text-cyan-600 md:text-5xl text-3xl m-20 dark:text-cyan-300">Welcome!</h1>
       <Accordion className="mx-auto md:max-w-5xl max-w-sm p-5" type="multiple">
         {homeContent.map((item) => (
             <AccordionItem value={item.index} key={item.index}>
@@ -38,10 +39,11 @@ export default function Home() {
             </AccordionContent>
             </AccordionItem>
         ))}
-        </Accordion>
-      <iframe src="katelyn_nguyen_resume_20250716.pdf" className="mx-auto md:w-6/10 min-h-100 p-5">
-
-      </iframe>
+      </Accordion>
+      <h1 className="text-slate font-semibold text-cyan-600 md:text-5xl text-3xl m-20 dark:text-cyan-300">Resume</h1>
+      <iframe src="katelyn_nguyen_resume_20250716.pdf" className="mx-auto md:w-6/10 min-h-100 p-5"></iframe>
+      <h1 className="text-slate font-semibold text-cyan-600 md:text-5xl text-3xl m-20 dark:text-cyan-300">Unofficial Transcript</h1>
+      <iframe src="katelyn_nguyen_unofficial_transcript_20250825.pdf" className="mx-auto md:w-6/10 min-h-100 p-5"></iframe>
     </div>
   );
 }
