@@ -7,7 +7,7 @@ import ImageCarousel from "@/components/ImageCarousel";
 import DetailsAccordion from "@/components/DetailsAccordion";
 
 
-export default function battleshipPage() {
+export default function POSPage() {
   return (
     <>
     <DetailsAccordion items={POSContent}/>        

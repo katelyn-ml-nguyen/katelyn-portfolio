@@ -54,6 +54,7 @@ export const breadcrumbRegistry: { [base: string]: BreadcrumbNode } = {
         ]
        },
       { label: "Point of Sales System", href: "/projects/POS" },
+      { label: "Personal Website", href: "/projects/personalWebsite" },
       { label: "License Manager System & Inventory Manager System", href: "/projects/LicensingInventory" },
       // Add more subpages here
     ],

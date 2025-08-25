@@ -102,12 +102,41 @@ export const projectContent = [
     {
         index: 4,
         logo: "",
+        projectName: "Personal Website",
+        sponsor: "Texas A&M University Department of Computer Science",
+        positionAndDates: [
+            {
+                pos: "Front-End Developer",
+                date: "Aug 2024",
+            },
+        ],
+        location: "College Station, TX",
+        detailsLink: "/projects/PersonalWebsite",
+        bullets: [
+            "Learned HTML and CSS ab initio",
+            "Created a static website",
+            "",
+            "",
+        ],
+        skills: [
+            "HTML", "CSS", 
+        ],
+        projectCredits: [        
+            {
+                title: "Programmer",
+                name: "Katelyn Nguyen",
+            },
+        ]
+    },
+    {
+        index: 5,
+        logo: "",
         projectName: "Licensing Management Systems, Inventory Management System",
         sponsor: "MS Directional",
         positionAndDates: [
             {
                 pos: "Full Stack Developer, Embedded Systems Programmer",
-                date: "Oct 2024 - Dec 2024",
+                date: "May 2023 - May 2024",
             },
         ],
         location: "Katy, TX",
@@ -119,7 +148,7 @@ export const projectContent = [
             "Designed a cloud-based SQL database using MySQL Workbench for encrypted license and parts inventory management",
         ],
         skills: [
-            "C#", "XAML", "WPF", "MySQL", "Windows Registry", 
+            "C#", "XAML", "WPF", "MySQL", "MySQL Workbench", "Windows Registry", 
         ],
         projectCredits: [
             {
