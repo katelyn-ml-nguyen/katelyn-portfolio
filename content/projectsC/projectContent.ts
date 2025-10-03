@@ -107,19 +107,19 @@ export const projectContent = [
         positionAndDates: [
             {
                 pos: "Front-End Developer",
-                date: "Aug 2024",
+                date: "Aug 2024, Aug 2025",
             },
         ],
         location: "College Station, TX",
         detailsLink: "/projects/PersonalWebsite",
         bullets: [
             "Learned HTML and CSS ab initio",
-            "Created a static website",
-            "",
+            "Originally created a static website",
+            "Updated to be a dynamic React project utilizing Shadcn components and TailwindCSS",
             "",
         ],
         skills: [
-            "HTML", "CSS", 
+            "HTML", "CSS", "React", "Nextjs", "TailwindCSS", "Shadcn", 
         ],
         projectCredits: [        
             {
